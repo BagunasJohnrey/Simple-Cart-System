@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Poppins", sans-serif; 
+
+  --color-red: #EA0038;
+  --color-white: #FFFFFF;
+  --color-black: #272525;
+}
+
+@layer components{
+
+  .card{
+    @apply max-w-xs rounded-lg shadow-lg bg-white;
+  }
+  .cardImage{
+    @apply w-full h-48 object-fill rounded-t-lg;
+  }
+  .cardButton{
+    @apply bg-red text-white w-full p-2 mt-4 rounded hover:bg-red/80;
+  }
+}
