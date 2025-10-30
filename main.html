@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jollibee</title>
+    <link rel="stylesheet" href="src/output.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="images/logo.png" type="image/png">
+</head>
+
+<body>
+    <main class="font-display min-h-screen">
+
+        <nav class="bg-red p-4 shadow-md sticky top-0 z-10">
+            <div class="container mx-auto flex justify-between items-center">
+                <div class="flex items-center">
+                    <img src="images/logo.png" alt="Jollibee Logo" class="h-8 w-auto">
+                    <span class="text-white text-xl font-bold hidden sm:block ml-2">Jollibee</span>
+                </div>
+                <div class="space-x-4 hidden sm:flex">
+                    <a href="#menu" class="text-white hover:text-red-200 transition duration-300">Menu</a>
+                    <a href="#deals" class="text-white hover:text-red-200 transition duration-300">Deals</a>
+                    <a href="#cart" class="text-white hover:text-red-200 transition duration-300">Cart</a>
+                </div>
+            </div>
+        </nav>
+
+        <section class="relative h-screen flex items-center justify-center text-center">
+            <img src="https://scontent.fmnl45-2.fna.fbcdn.net/v/t39.30808-6/480565542_934080112229352_6693480923043199637_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=833d8c&_nc_ohc=-pSvNFEXWQYQ7kNvwEGpj7-&_nc_oc=Adl8tV2TKCgdimTfLrfO06Z7qi1d5N4JUHwGDd9UXw73InCMXj1eO0bd62fzpkRZcHv-d34bOIYgTDsw_cMNI048&_nc_zt=23&_nc_ht=scontent.fmnl45-2.fna&_nc_gid=0M_quW75m2ytrtZROCdCfQ&oh=00_Afe5rXY2ccC7KOd2kT8p8iySRNWPoC3BcETC-JQiA0wnNA&oe=690920FD"
+                alt="A delicious spread of Jollibee food items" class="absolute inset-0 w-full h-full object-cover" />
+
+            <div class="absolute inset-0 bg-black opacity-75"></div>
+
+            <div class="relative text-white px-4 max-w-4xl mx-auto">
+                <h1 class="text-7xl md:text-8xl font-extrabold mb-6 drop-shadow-xl tracking-tight">Langhap Sarap!</h1>
+                <p class="text-xl md:text-2xl mx-auto mb-10 font-light drop-shadow-lg">
+                    Bringing joy to every meal, every day. Taste the crispy, juicy
+                    Chickenjoy and all-time Jollibee favorites.
+                </p>
+                <a href="#menu"
+                    class="cardButton font-bold px-10 py-4 rounded-full shadow-lg transition duration-300 text-xl uppercase tracking-wider">
+                    Order Now</a>
+            </div>
+        </section>
+
+        <section id="menu" class="py-8">
+
+            <h1 class="text-4xl md:text-3xl font-extrabold mb-6 tracking-tight text-center">All Time Favorites!</h1>
+
+            <div class="flex flex-wrap justify-center gap-8">
+
+                <div class="card">
+                    <img src="images/chickenjoy.png" alt="Chickenjoy" class="cardImage">
+                    <div class="p-4">
+                        <h3 class="text-xl font-semibold text-black">Crispy Chickenjoy</h3>
+                        <p class="text-black mt-2">Crispy fried chicken served with gravy.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="images/spaghetti.png" alt="Spaghetti" class="cardImage">
+                    <div class="p-4">
+                        <h3 class="text-xl font-semibold text-black">Jolly Spaghetti</h3>
+                        <p class="text-gray-600 mt-2">Sweet-style Filipino spaghetti with hotdog and cheese.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="Images/Burgersteak.png" alt="Burger Steak" class="cardImage">
+                    <div class="p-4">
+                        <h3 class="text-xl font-semibold text-black">Burger Steak</h3>
+                        <p class="text-gray-600 mt-2">Juicy burger patties served with savory mushroom gravy.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="images/Palabok.png" alt="Palabok Solo" class="cardImage">
+                    <div class="p-4">
+                        <h3 class="text-xl font-semibold text-black">Palabok Solo</h3>
+                        <p class="text-gray-600 mt-2">A Filipino noodle dish with savory garlic sauce, pork, and egg.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="cart" class="py-16 px-4">
+            <div
+                class="max-w-6xl mx-auto bg-white shadow-2xl rounded-xl grid grid-cols-1 lg:grid-cols-3 gap-10 p-6 md:p-10">
+                <div class="lg:col-span-2">
+                    <h2 class="text-3xl font-bold mb-8 text-gray-800">
+                        Your Cart <span class="text-gray-500 text-lg">(3 Items)</span>
+                    </h2>
+
+                    <div class="space-y-6">
+                        <div class="flex items-center justify-between border-b pb-6">
+                            <div class="flex items-center space-x-4">
+                                <img src="images/chickenjoy.png" alt="Chickenjoy"
+                                    class="w-20 h-20 object-cover rounded-lg" />
+                                <div>
+                                    <h3 class="font-semibold text-lg text-gray-900">
+                                        1-pc Chickenjoy Solo
+                                    </h3>
+                                    <p class="text-sm text-gray-500">Unit Price: ₱135.00</p>
+                                    <button class="text-red-500 text-sm hover:text-red-700 transition"
+                                        aria-label="Remove Chickenjoy">
+                                        Remove
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-6">
+                                <div class="flex items-center border border-gray-300 rounded-lg">
+                                    <button
+                                        class="px-3 py-1 text-gray-600 hover:bg-gray-100 rounded-l-lg text-lg font-bold"
+                                        aria-label="Decrease quantity">-</button>
+                                    <span class="px-4 text-lg font-semibold border-x text-gray-800">1</span>
+                                    <button
+                                        class="px-3 py-1 text-gray-600 hover:bg-gray-100 rounded-r-lg text-lg font-bold"
+                                        aria-label="Increase quantity">+</button>
+                                </div>
+                                <p class="font-bold text-gray-900 w-16 text-right">₱135.00</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center justify-between border-b pb-6">
+                            <div class="flex items-center space-x-4">
+                                <img src="images/spaghetti.png" alt="Spaghetti"
+                                    class="w-20 h-20 object-cover rounded-lg" />
+                                <div>
+                                    <h3 class="font-semibold text-lg text-gray-900">
+                                        Jolly Spaghetti Solo
+                                    </h3>
+                                    <p class="text-sm text-gray-500">Unit Price: ₱75.00</p>
+                                    <button class="text-red-500 text-sm hover:text-red-700 transition"
+                                        aria-label="Remove Spaghetti">
+                                        Remove
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-6">
+                                <div class="flex items-center border border-gray-300 rounded-lg">
+                                    <button
+                                        class="px-3 py-1 text-gray-600 hover:bg-gray-100 rounded-l-lg text-lg font-bold"
+                                        aria-label="Decrease quantity">-</button>
+                                    <span class="px-4 text-lg font-semibold border-x text-gray-800">1</span>
+                                    <button
+                                        class="px-3 py-1 text-gray-600 hover:bg-gray-100 rounded-r-lg text-lg font-bold"
+                                        aria-label="Increase quantity">+</button>
+                                </div>
+                                <p class="font-bold text-gray-900 w-16 text-right">₱75.00</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center justify-between border-b pb-6">
+                            <div class="flex items-center space-x-4">
+                                <img src="images/Burgersteak.png" alt="Burger Steak"
+                                    class="w-20 h-20 object-cover rounded-lg" />
+                                <div>
+                                    <h3 class="font-semibold text-lg text-gray-900">
+                                        1-pc Burger Steak Solo
+                                    </h3>
+                                    <p class="text-sm text-gray-500">Unit Price: ₱76.00</p>
+                                    <button class="text-red-500 text-sm hover:text-red-700 transition"
+                                        aria-label="Remove Burger Steak">
+                                        Remove
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-6">
+                                <div class="flex items-center border border-gray-300 rounded-lg">
+                                    <button
+                                        class="px-3 py-1 text-gray-600 hover:bg-gray-100 rounded-l-lg text-lg font-bold"
+                                        aria-label="Decrease quantity">-</button>
+                                    <span class="px-4 text-lg font-semibold border-x text-gray-800">1</span>
+                                    <button
+                                        class="px-3 py-1 text-gray-600 hover:bg-gray-100 rounded-r-lg text-lg font-bold"
+                                        aria-label="Increase quantity">+</button>
+                                </div>
+                                <p class="font-bold text-gray-900 w-16 text-right">₱76.00</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#menu" class="text-red text-base font-medium hover:underline inline-block mt-6">&larr;
+                        Continue Shopping</a>
+                </div>
+
+                <aside class="bg-red-50 rounded-xl p-6 shadow-inner border border-red-200 h-fit sticky top-24">
+                    <h3 class="text-2xl font-bold mb-6 text-gray-800">Order Summary </h3>
+
+                    <div class="space-y-3">
+                        <div class="flex justify-between text-gray-700">
+                            <span>1-pc Chickenjoy Solo</span>
+                            <span class="font-semibold">₱135.00</span>
+                        </div>
+                        <div class="flex justify-between text-gray-700">
+                            <span>Jolly Spaghetti Solo</span>
+                            <span class="font-semibold">₱75.00</span>
+                        </div>
+                        <div class="flex justify-between text-gray-700">
+                            <span>1-pc Burger Steak Solo</span>
+                            <span class="font-semibold">₱76.00</span>
+                        </div>
+                        <div class="flex justify-between border-y py-3 my-4">
+                            <span class="text-gray-700">Subtotal</span>
+                            <span class="font-semibold">₱286.00</span>
+                        </div>
+                        <div class="flex justify-between text-gray-700">
+                            <span>Delivery Fee (Est.)</span>
+                            <span class="font-semibold">₱50.00</span>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-between font-extrabold text-2xl border-t pt-4 mt-4">
+                        <span>Total Cost</span>
+                        <span class="text-red">₱336.00</span>
+                    </div>
+
+                    <button
+                        class="bg-red text-white w-full py-4 mt-8 rounded-full font-bold text-lg border-3 border-transparent hover:border-3 hover:border-red hover:bg-white hover:text-red transition shadow-lg">Proceed
+                        to Checkout</button>
+                </aside>
+            </div>
+        </section>
+
+
+        <div class="max-w-7xl mx-auto">
+
+            <section id="hero"
+                class="bg-red text-white m-5 p-12 rounded-3xl shadow-xl mb-16 mt-6 overflow-hidden relative">
+                <div class="flex flex-col lg:flex-row items-center justify-between">
+                    <div class="lg:w-1/2 space-y-4 text-center lg:text-left">
+                        <p class="text-xl font-medium text-jolly-white uppercase">The Legendary Favorite</p>
+                        <h1 class="text-6xl font-black">CRISPY, JUICY, <br> CHICKENJOY!</h1>
+                        <p class="text-lg mt-3 lg:pr-10">Experience the Philippines' favorite fried chicken, always
+                            delicious and served with our signature gravy.</p>
+                        <a href="#menu"
+                            class="inline-block px-10 py-4 mt-6 bg-white text-red font-bold text-xl rounded-full hover:scale-105 transition shadow-lg">Order
+                            Now for Happiness!</a>
+                    </div>
+                    <div class="lg:w-1/2 mt-8 lg:mt-0 flex justify-center lg:justify-end">
+                        <img src="https://i.ibb.co/zTtB1Rh4/restoration-image-20251030-213549.png"
+                            alt="Chickenjoy Plate"
+                            class="w-full max-w-xs sm:max-w-md lg:w-96 object-contain m-0 p-0 block leading-none">
+                    </div>
+                </div>
+            </section>
+
+            <div class="max-w-7xl mx-auto px-6 py-16">
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+
+                    <section id="menu" class="lg:col-span-2">
+                        <h2 class="text-4xl font-bold my-12 text-gray-900 border-b-4 border-red inline-block pb-1">
+                            All-Time Favorites
+                        </h2>
+
+                        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 items-start">
+
+                            <article class="card border border-gray-100 flex flex-col h-full">
+                                <img src="https://cdn.okya.co/15940ed2-9c51-4076-bcb7-6dc8bb54f3d4~1/nth/0/-/format/auto/"
+                                    class="cardImage w-full object-cover">
+
+                                <div class="flex flex-col flex-1 justify-between p-4">
+                                    <div>
+                                        <h3 class="text-lg font-bold text-gray-900 mb-3">1 - pc. Chickenjoy New Spicy
+                                            Solo</h3>
+                                    </div>
+
+                                    <div class="space-y-2 mt-auto">
+                                        <p class="font-semibold text-lg text-red">₱135.00</p>
+                                        <button class="cardButton w-full">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card border border-gray-100 flex flex-col h-full">
+                                <img src="https://cdn.okya.co/01cf0b81-10bf-4958-a63d-3e988d0cc053~1/nth/0/-/format/auto/"
+                                    class="cardImage w-full object-cover">
+
+                                <div class="flex flex-col flex-1 justify-between p-4">
+                                    <div>
+                                        <h3 class="text-lg font-bold text-gray-900 mb-3">1 - pc. Chickenjoy New Spicy w/
+                                            Burger Steak Solo</h3>
+                                    </div>
+
+                                    <div class="space-y-2 mt-auto">
+                                        <p class="font-semibold text-lg text-red">₱135.00</p>
+                                        <button class="cardButton w-full">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card border border-gray-100 flex flex-col h-full">
+                                <img src="https://cdn.okya.co/2735051a-32f0-4317-85a6-3aa4d1c73911~1/nth/0/-/format/auto/"
+                                    class="cardImage w-full object-cover">
+
+                                <div class="flex flex-col flex-1 justify-between p-4">
+                                    <div>
+                                        <h3 class="text-lg font-bold text-gray-900 mb-3">1 - pc. Chickenjoy New Spicy w/
+                                            Burger Steak w/ Drink</h3>
+                                    </div>
+
+                                    <div class="space-y-2 mt-auto">
+                                        <p class="font-semibold text-lg text-red">₱135.00</p>
+                                        <button class="cardButton w-full">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card border border-gray-100 flex flex-col h-full">
+                                <img src="https://cdn.okya.co/132a1918-67db-425e-b620-e1990f4afb24~1/nth/0/-/format/auto/"
+                                    class="cardImage w-full object-cover">
+
+                                <div class="flex flex-col flex-1 justify-between p-4">
+                                    <div>
+                                        <h3 class="text-lg font-bold text-gray-900 mb-3">1 - pc. Chickenjoy New Spicy w/
+                                            Coke Float</h3>
+                                    </div>
+
+                                    <div class="space-y-2 mt-auto">
+                                        <p class="font-semibold text-lg text-red">₱135.00</p>
+                                        <button class="cardButton w-full">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card border border-gray-100 flex flex-col h-full">
+                                <img src="https://cdn.okya.co/3d843f99-0bf3-45bb-81db-9b3059f46357~1/nth/0/-/format/auto/"
+                                    class="cardImage w-full object-cover">
+
+                                <div class="flex flex-col flex-1 justify-between p-4">
+                                    <div>
+                                        <h3 class="text-lg font-bold text-gray-900 mb-3">1 - pc. Chickenjoy New Spicy w/
+                                            Drink</h3>
+                                    </div>
+
+                                    <div class="space-y-2 mt-auto">
+                                        <p class="font-semibold text-lg text-red">₱135.00</p>
+                                        <button class="cardButton w-full">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card border border-gray-100 flex flex-col h-full">
+                                <img src="https://cdn.okya.co/d2b4211c-a687-44b8-989d-908cf9baf963~1/nth/0/-/format/auto/"
+                                    class="cardImage w-full object-cover">
+
+                                <div class="flex flex-col flex-1 justify-between p-4">
+                                    <div>
+                                        <h3 class="text-lg font-bold text-gray-900 mb-3">1 - pc. Chickenjoy New Spicy w/
+                                            Fries Solo</h3>
+                                    </div>
+
+                                    <div class="space-y-2 mt-auto">
+                                        <p class="font-semibold text-lg text-red">₱135.00</p>
+                                        <button class="cardButton w-full">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card border border-gray-100 flex flex-col h-full">
+                                <img src="https://cdn.okya.co/6964e1cb-52c5-4633-9b40-0067909db467~1/nth/0/-/format/auto/"
+                                    class="cardImage w-full object-cover">
+
+                                <div class="flex flex-col flex-1 justify-between p-4">
+                                    <div>
+                                        <h3 class="text-lg font-bold text-gray-900 mb-3">Special Cheesy Yumburger Solo
+                                        </h3>
+                                    </div>
+
+                                    <div class="space-y-2 mt-auto">
+                                        <p class="font-semibold text-lg text-red">₱82.00</p>
+                                        <button class="cardButton w-full">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card border border-gray-100 flex flex-col h-full">
+                                <img src="https://cdn.okya.co/6becd5ec-6040-4c3a-ad65-8da488d1f7dd~1/nth/0/-/format/auto/"
+                                    class="cardImage w-full object-cover">
+
+                                <div class="flex flex-col flex-1 justify-between p-4">
+                                    <div>
+                                        <h3 class="text-lg font-bold text-gray-900 mb-3">Special Cheesy Yumburger w/
+                                            Drink</h3>
+                                    </div>
+
+                                    <div class="space-y-2 mt-auto">
+                                        <p class="font-semibold text-lg text-red">₱106.00</p>
+                                        <button class="cardButton w-full">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card border border-gray-100 flex flex-col h-full">
+                                <img src="https://cdn.okya.co/583cb829-4ab1-48ee-a6d1-e39e0917ad08~1/nth/0/-/format/auto/"
+                                    class="cardImage w-full object-cover">
+
+                                <div class="flex flex-col flex-1 justify-between p-4">
+                                    <div>
+                                        <h3 class="text-lg font-bold text-gray-900 mb-3">Special Cheesy Yumburger w/
+                                            Fries & Drink</h3>
+                                    </div>
+
+                                    <div class="space-y-2 mt-auto">
+                                        <p class="font-semibold text-lg text-red">₱156.00</p>
+                                        <button class="cardButton w-full">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card border border-gray-100 flex flex-col h-full">
+                                <img src="https://cdn.okya.co/db30f984-2569-464a-925f-a119c08a216d~1/nth/0/-/format/auto/"
+                                    class="cardImage w-full object-cover">
+
+                                <div class="flex flex-col flex-1 justify-between p-4">
+                                    <div>
+                                        <h3 class="text-lg font-bold text-gray-900 mb-3">Double Special Cheesy Yumburger
+                                            Solo</h3>
+                                    </div>
+
+                                    <div class="space-y-2 mt-auto">
+                                        <p class="font-semibold text-lg text-red">₱150.00</p>
+                                        <button class="cardButton w-full">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card border border-gray-100 flex flex-col h-full">
+                                <img src="https://cdn.okya.co/80d9e23a-f8dd-4746-8130-67cde5e37c4f~1/nth/0/-/format/auto/"
+                                    class="cardImage w-full object-cover">
+
+                                <div class="flex flex-col flex-1 justify-between p-4">
+                                    <div>
+                                        <h3 class="text-lg font-bold text-gray-900 mb-3">Double Special Cheesy Yumburger
+                                            w/ Drink</h3>
+                                    </div>
+
+                                    <div class="space-y-2 mt-auto">
+                                        <p class="font-semibold text-lg text-red">₱174.00</p>
+                                        <button class="cardButton w-full">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card border border-gray-100 flex flex-col h-full">
+                                <img src="https://cdn.okya.co/7dc8d9fc-b940-464f-a89c-0f3d86f01320~1/nth/0/-/format/auto/"
+                                    class="cardImage w-full object-cover">
+
+                                <div class="flex flex-col flex-1 justify-between p-4">
+                                    <div>
+                                        <h3 class="text-lg font-bold text-gray-900 mb-3">Double Special Cheesy Yumburger
+                                            w/ Fries & Drink</h3>
+                                    </div>
+
+                                    <div class="space-y-2 mt-auto">
+                                        <p class="font-semibold text-lg text-red">₱224.00</p>
+                                        <button class="cardButton w-full">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card border border-gray-100 flex flex-col h-full">
+                                <img src="https://cdn.okya.co/b4582380-df6c-432d-9d12-e6a840732273~1/nth/0/-/format/auto/"
+                                    class="cardImage w-full object-cover">
+
+                                <div class="flex flex-col flex-1 justify-between p-4">
+                                    <div>
+                                        <h3 class="text-lg font-bold text-gray-900 mb-3">1 - pc. Chickenjoy New Spicy,
+                                            Burger Steak & Half Jolly Spaghetti Super Meal w/ Drink</h3>
+                                    </div>
+
+                                    <div class="space-y-2 mt-auto">
+                                        <p class="font-semibold text-lg text-red">₱232.00</p>
+                                        <button class="cardButton w-full">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card border border-gray-100 flex flex-col h-full">
+                                <img src="https://cdn.okya.co/a7b46e5f-6b2e-4bf4-9362-4e600110bc3d~1/nth/0/-/format/auto/"
+                                    class="cardImage w-full object-cover">
+
+                                <div class="flex flex-col flex-1 justify-between p-4">
+                                    <div>
+                                        <h3 class="text-lg font-bold text-gray-900 mb-3">1-pc. Burger Steak w/ Double
+                                            Rice and Drink</h3>
+                                    </div>
+
+                                    <div class="space-y-2 mt-auto">
+                                        <p class="font-semibold text-lg text-red">₱101.00</p>
+                                        <button class="cardButton w-full">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card border border-gray-100 flex flex-col h-full">
+                                <img src="https://cdn.okya.co/e52e8d4b-67eb-4d5f-a35f-484337a394e1~1/nth/0/-/format/auto/"
+                                    class="cardImage w-full object-cover">
+
+                                <div class="flex flex-col flex-1 justify-between p-4">
+                                    <div>
+                                        <h3 class="text-lg font-bold text-gray-900 mb-3">1-pc. Burger Steak w/ Double
+                                            Rice and Drink</h3>
+                                    </div>
+
+                                    <div class="space-y-2 mt-auto">
+                                        <p class="font-semibold text-lg text-red">₱101.00</p>
+                                        <button class="cardButton w-full">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card border border-gray-100 flex flex-col h-full">
+                                <img src="https://cdn.okya.co/a23e1634-ad10-452b-8452-17b9bcc794cf~1/nth/0/-/format/auto/"
+                                    class="cardImage w-full object-cover">
+
+                                <div class="flex flex-col flex-1 justify-between p-4">
+                                    <div>
+                                        <h3 class="text-lg font-bold text-gray-900 mb-3">Burger Steak Family Savers</h3>
+                                    </div>
+
+                                    <div class="space-y-2 mt-auto">
+                                        <p class="font-semibold text-lg text-red">₱495.00</p>
+                                        <button class="cardButton w-full">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card border border-gray-100 flex flex-col h-full">
+                                <img src="https://cdn.okya.co/e9c1c2c5-dda4-4141-a31a-9c1962a4b1bb~1/nth/0/-/format/auto/"
+                                    class="cardImage w-full object-cover">
+
+                                <div class="flex flex-col flex-1 justify-between p-4">
+                                    <div>
+                                        <h3 class="text-lg font-bold text-gray-900 mb-3">6 - pc. Burger Steak Family Pan
+                                        </h3>
+                                    </div>
+
+                                    <div class="space-y-2 mt-auto">
+                                        <p class="font-semibold text-lg text-red">₱389.00</p>
+                                        <button class="cardButton w-full">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card border border-gray-100 flex flex-col h-full">
+                                <img src="https://cdn.okya.co/4ffdf854-2970-41a3-a65e-6d30189e5542~1/nth/0/-/format/auto/"
+                                    class="cardImage w-full object-cover">
+
+                                <div class="flex flex-col flex-1 justify-between p-4">
+                                    <div>
+                                        <h3 class="text-lg font-bold text-gray-900 mb-3">Jolly Spaghetti Solo</h3>
+                                    </div>
+
+                                    <div class="space-y-2 mt-auto">
+                                        <p class="font-semibold text-lg text-red">₱65.00</p>
+                                        <button class="cardButton w-full">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card border border-gray-100 flex flex-col h-full">
+                                <img src="https://cdn.okya.co/bb087ec0-2d94-4afb-8427-cb47f0262520~1/nth/0/-/format/auto/"
+                                    class="cardImage w-full object-cover">
+
+                                <div class="flex flex-col flex-1 justify-between p-4">
+                                    <div>
+                                        <h3 class="text-lg font-bold text-gray-900 mb-3">Jolly Spaghetti w/ Drink</h3>
+                                    </div>
+
+                                    <div class="space-y-2 mt-auto">
+                                        <p class="font-semibold text-lg text-red">₱89.00</p>
+                                        <button class="cardButton w-full">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card border border-gray-100 flex flex-col h-full">
+                                <img src="https://cdn.okya.co/c1837243-65ff-45f7-b0bd-e82aea4673bc~1/nth/0/-/format/auto/"
+                                    class="cardImage w-full object-cover">
+
+                                <div class="flex flex-col flex-1 justify-between p-4">
+                                    <div>
+                                        <h3 class="text-lg font-bold text-gray-900 mb-3">Jolly Spaghetti w/ Fries &
+                                            Drink</h3>
+                                    </div>
+
+                                    <div class="space-y-2 mt-auto">
+                                        <p class="font-semibold text-lg text-red">₱125.00</p>
+                                        <button class="cardButton w-full">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card border border-gray-100 flex flex-col h-full">
+                                <img src="https://cdn.okya.co/0fa429ac-820d-4d54-92c0-0302faa610b1~1/nth/0/-/format/auto/"
+                                    class="cardImage w-full object-cover">
+
+                                <div class="flex flex-col flex-1 justify-between p-4">
+                                    <div>
+                                        <h3 class="text-lg font-bold text-gray-900 mb-3">Jolly Spaghetti w/ Fries &
+                                            Drink</h3>
+                                    </div>
+
+                                    <div class="space-y-2 mt-auto">
+                                        <p class="font-semibold text-lg text-red">₱125.00</p>
+                                        <button class="cardButton w-full">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card border border-gray-100 flex flex-col h-full">
+                                <img src="https://cdn.okya.co/fe5e3752-d2b2-4da1-8e3e-2e73a186ece0~1/nth/0/-/format/auto/"
+                                    class="cardImage w-full object-cover">
+
+                                <div class="flex flex-col flex-1 justify-between p-4">
+                                    <div>
+                                        <h3 class="text-lg font-bold text-gray-900 mb-3">Palabok Solo</h3>
+                                    </div>
+
+                                    <div class="space-y-2 mt-auto">
+                                        <p class="font-semibold text-lg text-red">₱119.00</p>
+                                        <button class="cardButton w-full">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card border border-gray-100 flex flex-col h-full">
+                                <img src="https://cdn.okya.co/fb137a8e-1d99-431f-91a4-b52ed18aaa61~1/nth/0/-/format/auto/"
+                                    class="cardImage w-full object-cover">
+
+                                <div class="flex flex-col flex-1 justify-between p-4">
+                                    <div>
+                                        <h3 class="text-lg font-bold text-gray-900 mb-3">Palabok w/ Drink</h3>
+                                    </div>
+
+                                    <div class="space-y-2 mt-auto">
+                                        <p class="font-semibold text-lg text-red">₱143.00</p>
+                                        <button class="cardButton w-full">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card border border-gray-100 flex flex-col h-full">
+                                <img src="https://cdn.okya.co/b06c40cb-aa6a-4eeb-b296-1681b947bd7c~1/nth/0/-/format/auto/"
+                                    class="cardImage w-full object-cover">
+
+                                <div class="flex flex-col flex-1 justify-between p-4">
+                                    <div>
+                                        <h3 class="text-lg font-bold text-gray-900 mb-3">Rocky Road Sundae made with
+                                            KITKAT</h3>
+                                    </div>
+
+                                    <div class="space-y-2 mt-auto">
+                                        <p class="font-semibold text-lg text-red">₱65.00</p>
+                                        <button class="cardButton w-full">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card border border-gray-100 flex flex-col h-full">
+                                <img src="https://cdn.okya.co/8b99c3c0-4ddd-4c54-b397-879d61de656b~1/nth/0/-/format/auto/"
+                                    class="cardImage w-full object-cover">
+
+                                <div class="flex flex-col flex-1 justify-between p-4">
+                                    <div>
+                                        <h3 class="text-lg font-bold text-gray-900 mb-3">Cookies & Cream Sundae</h3>
+                                    </div>
+
+                                    <div class="space-y-2 mt-auto">
+                                        <p class="font-semibold text-lg text-red">₱60.00</p>
+                                        <button class="cardButton w-full">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card border border-gray-100 flex flex-col h-full">
+                                <img src="https://cdn.okya.co/1685ab7a-4bd2-4a9a-9306-0153b7341e3c~1/nth/0/-/format/auto/"
+                                    class="cardImage w-full object-cover">
+
+                                <div class="flex flex-col flex-1 justify-between p-4">
+                                    <div>
+                                        <h3 class="text-lg font-bold text-gray-900 mb-3">Peach Mango Pie</h3>
+                                    </div>
+
+                                    <div class="space-y-2 mt-auto">
+                                        <p class="font-semibold text-lg text-red">₱50.00</p>
+                                        <button class="cardButton w-full">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card border border-gray-100 flex flex-col h-full">
+                                <img src="https://cdn.okya.co/51f4c7d7-a954-4eef-a3b1-65001549f3e4~1/nth/0/-/format/auto/"
+                                    class="cardImage w-full object-cover">
+
+                                <div class="flex flex-col flex-1 justify-between p-4">
+                                    <div>
+                                        <h3 class="text-lg font-bold text-gray-900 mb-3">Peach Mango 3 Pies To-Go</h3>
+                                    </div>
+
+                                    <div class="space-y-2 mt-auto">
+                                        <p class="font-semibold text-lg text-red">₱145.00</p>
+                                        <button class="cardButton w-full">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card border border-gray-100 flex flex-col h-full">
+                                <img src="https://cdn.okya.co/f6d39d99-19b5-4bbc-aedb-e75a51daa8a0~1/nth/0/-/format/auto/"
+                                    class="cardImage w-full object-cover">
+
+                                <div class="flex flex-col flex-1 justify-between p-4">
+                                    <div>
+                                        <h3 class="text-lg font-bold text-gray-900 mb-3">Peach Mango 6 Pies To-Go</h3>
+                                    </div>
+
+                                    <div class="space-y-2 mt-auto">
+                                        <p class="font-semibold text-lg text-red">₱285.00</p>
+                                        <button class="cardButton w-full">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card border border-gray-100 flex flex-col h-full">
+                                <img src="https://cdn.okya.co/061b81f3-971a-426a-a44d-ec64387bbf73~1/nth/0/-/format/auto/"
+                                    class="cardImage w-full object-cover">
+
+                                <div class="flex flex-col flex-1 justify-between p-4">
+                                    <div>
+                                        <h3 class="text-lg font-bold text-gray-900 mb-3">Large Peach Mango Pie</h3>
+                                    </div>
+
+                                    <div class="space-y-2 mt-auto">
+                                        <p class="font-semibold text-lg text-red">₱70.00</p>
+                                        <button class="cardButton w-full">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card border border-gray-100 flex flex-col h-full">
+                                <img src="https://cdn.okya.co/602de814-d1d5-4437-943c-3b021cfa2c51~1/nth/0/-/format/auto/"
+                                    class="cardImage w-full object-cover">
+
+                                <div class="flex flex-col flex-1 justify-between p-4">
+                                    <div>
+                                        <h3 class="text-lg font-bold text-gray-900 mb-3">Large Peach Mango Pie 3 Pies
+                                            To-Go</h3>
+                                    </div>
+
+                                    <div class="space-y-2 mt-auto">
+                                        <p class="font-semibold text-lg text-red">₱201.00</p>
+                                        <button class="cardButton w-full">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card border border-gray-100 flex flex-col h-full">
+                                <img src="https://cdn.okya.co/1dc2dff5-0dc6-4566-835f-a8dd2af3d8fa~1/nth/0/-/format/auto/"
+                                    class="cardImage w-full object-cover">
+
+                                <div class="flex flex-col flex-1 justify-between p-4">
+                                    <div>
+                                        <h3 class="text-lg font-bold text-gray-900 mb-3">Chocolate Sundae</h3>
+                                    </div>
+
+                                    <div class="space-y-2 mt-auto">
+                                        <p class="font-semibold text-lg text-red">₱50.00</p>
+                                        <button class="cardButton w-full">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                        </div>
+                    </section>
+
+                    <aside id="cart" class="lg:col-span-1 height-fit">
+                        <div class="bg-white rounded-xl shadow-2xl border-2 border-red p-6 sticky top-24">
+                            <h2 class="text-2xl font-bold mb-6 text-gray-800">
+                                Your Cart <span class="text-gray-500 text-base">(3 Items)</span>
+                            </h2>
+
+                            <div class="space-y-4 mb-6 overflow-y-auto max-h-96 pr-2 no-scrollbar">
+
+                                <div class="flex items-start space-x-3 border-b pb-4">
+                                    <img src="images/chickenjoy.png" alt="Chickenjoy"
+                                        class="w-20 h-20 object-cover rounded-lg" />
+                                    <div class="flex-1 min-w-0">
+                                        <div class="flex items-start justify-between mb-2">
+                                            <h3 class="font-semibold text-sm text-gray-900">Jolly Spaghetti Solo</h3>
+                                            <button class="text-gray-400 hover:text-red transition ml-2"
+                                                title="Remove item">
+                                                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4"
+                                                    viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                                    stroke-width="2">
+                                                    <path
+                                                        d="M3 6h18M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6m3 0V4a2 2 0 012-2h4a2 2 0 012 2v2M10 11v6M14 11v6" />
+                                                </svg>
+                                            </button>
+                                        </div>
+                                        <div class="flex items-center justify-between mt-2">
+                                            <div class="flex items-center border border-gray-300 rounded">
+                                                <button
+                                                    class="px-2 py-1 text-gray-600 hover:bg-gray-100 text-sm">-</button>
+                                                <span class="px-2 text-sm font-semibold border-x text-gray-800">1</span>
+                                                <button
+                                                    class="px-2 py-1 text-gray-600 hover:bg-gray-100 text-sm">+</button>
+                                            </div>
+                                            <p class="font-bold text-red text-sm">₱75.00</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start space-x-3 border-b pb-4">
+                                    <img src="images/chickenjoy.png" alt="Chickenjoy"
+                                        class="w-20 h-20 object-cover rounded-lg" />
+                                    <div class="flex-1 min-w-0">
+                                        <div class="flex items-start justify-between mb-2">
+                                            <h3 class="font-semibold text-sm text-gray-900">Jolly Spaghetti Solo</h3>
+                                            <button class="text-gray-400 hover:text-red transition ml-2"
+                                                title="Remove item">
+                                                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4"
+                                                    viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                                    stroke-width="2">
+                                                    <path
+                                                        d="M3 6h18M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6m3 0V4a2 2 0 012-2h4a2 2 0 012 2v2M10 11v6M14 11v6" />
+                                                </svg>
+                                            </button>
+                                        </div>
+                                        <div class="flex items-center justify-between mt-2">
+                                            <div class="flex items-center border border-gray-300 rounded">
+                                                <button
+                                                    class="px-2 py-1 text-gray-600 hover:bg-gray-100 text-sm">-</button>
+                                                <span class="px-2 text-sm font-semibold border-x text-gray-800">1</span>
+                                                <button
+                                                    class="px-2 py-1 text-gray-600 hover:bg-gray-100 text-sm">+</button>
+                                            </div>
+                                            <p class="font-bold text-red text-sm">₱75.00</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start space-x-3 border-b pb-4">
+                                    <img src="images/chickenjoy.png" alt="Chickenjoy"
+                                        class="w-20 h-20 object-cover rounded-lg" />
+                                    <div class="flex-1 min-w-0">
+                                        <div class="flex items-start justify-between mb-2">
+                                            <h3 class="font-semibold text-sm text-gray-900">Jolly Spaghetti Solo</h3>
+                                            <button class="text-gray-400 hover:text-red transition ml-2"
+                                                title="Remove item">
+                                                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4"
+                                                    viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                                    stroke-width="2">
+                                                    <path
+                                                        d="M3 6h18M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6m3 0V4a2 2 0 012-2h4a2 2 0 012 2v2M10 11v6M14 11v6" />
+                                                </svg>
+                                            </button>
+                                        </div>
+                                        <div class="flex items-center justify-between mt-2">
+                                            <div class="flex items-center border border-gray-300 rounded">
+                                                <button
+                                                    class="px-2 py-1 text-gray-600 hover:bg-gray-100 text-sm">-</button>
+                                                <span class="px-2 text-sm font-semibold border-x text-gray-800">1</span>
+                                                <button
+                                                    class="px-2 py-1 text-gray-600 hover:bg-gray-100 text-sm">+</button>
+                                            </div>
+                                            <p class="font-bold text-red text-sm">₱75.00</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start space-x-3 border-b pb-4">
+                                    <img src="images/chickenjoy.png" alt="Chickenjoy"
+                                        class="w-20 h-20 object-cover rounded-lg" />
+                                    <div class="flex-1 min-w-0">
+                                        <div class="flex items-start justify-between mb-2">
+                                            <h3 class="font-semibold text-sm text-gray-900">Jolly Spaghetti Solo</h3>
+                                            <button class="text-gray-400 hover:text-red transition ml-2"
+                                                title="Remove item">
+                                                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4"
+                                                    viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                                    stroke-width="2">
+                                                    <path
+                                                        d="M3 6h18M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6m3 0V4a2 2 0 012-2h4a2 2 0 012 2v2M10 11v6M14 11v6" />
+                                                </svg>
+                                            </button>
+                                        </div>
+                                        <div class="flex items-center justify-between mt-2">
+                                            <div class="flex items-center border border-gray-300 rounded">
+                                                <button
+                                                    class="px-2 py-1 text-gray-600 hover:bg-gray-100 text-sm">-</button>
+                                                <span class="px-2 text-sm font-semibold border-x text-gray-800">1</span>
+                                                <button
+                                                    class="px-2 py-1 text-gray-600 hover:bg-gray-100 text-sm">+</button>
+                                            </div>
+                                            <p class="font-bold text-red text-sm">₱75.00</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start space-x-3 border-b pb-4">
+                                    <img src="images/chickenjoy.png" alt="Chickenjoy"
+                                        class="w-20 h-20 object-cover rounded-lg" />
+                                    <div class="flex-1 min-w-0">
+                                        <div class="flex items-start justify-between mb-2">
+                                            <h3 class="font-semibold text-sm text-gray-900">Jolly Spaghetti Solo</h3>
+                                            <button class="text-gray-400 hover:text-red transition ml-2"
+                                                title="Remove item">
+                                                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4"
+                                                    viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                                    stroke-width="2">
+                                                    <path
+                                                        d="M3 6h18M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6m3 0V4a2 2 0 012-2h4a2 2 0 012 2v2M10 11v6M14 11v6" />
+                                                </svg>
+                                            </button>
+                                        </div>
+                                        <div class="flex items-center justify-between mt-2">
+                                            <div class="flex items-center border border-gray-300 rounded">
+                                                <button
+                                                    class="px-2 py-1 text-gray-600 hover:bg-gray-100 text-sm">-</button>
+                                                <span class="px-2 text-sm font-semibold border-x text-gray-800">1</span>
+                                                <button
+                                                    class="px-2 py-1 text-gray-600 hover:bg-gray-100 text-sm">+</button>
+                                            </div>
+                                            <p class="font-bold text-red text-sm">₱75.00</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="bg-red-50 rounded-lg p-4 space-y-2 mb-4">
+                                <div class="flex justify-between text-sm text-gray-700">
+                                    <span>Subtotal</span>
+                                    <span class="font-semibold">₱286.00</span>
+                                </div>
+                                <div class="flex justify-between text-sm text-gray-700">
+                                    <span>Delivery Fee</span>
+                                    <span class="font-semibold">₱50.00</span>
+                                </div>
+                                <div class="flex justify-between font-bold text-lg border-t pt-2 mt-2">
+                                    <span>Total</span>
+                                    <span class="text-red">₱336.00</span>
+                                </div>
+                            </div>
+
+                            <button
+                                class="bg-red text-white w-full py-3 rounded-full font-bold hover:bg-red-700 transition shadow-lg">
+                                Proceed to Checkout
+                            </button>
+                        </div>
+                    </aside>
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </main>
+</body>
+
+</html>
